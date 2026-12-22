@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "proyectos.html",
+    "href": "proyectos.html",
+    "title": "Proyectos",
+    "section": "",
+    "text": "Una selección de trabajos donde combino datos, código y visualización para entender procesos políticos y sociales en el Perú."
+  },
+  {
+    "objectID": "proyectos.html#análisis",
+    "href": "proyectos.html#análisis",
+    "title": "Proyectos",
+    "section": "Análisis",
+    "text": "Análisis\nEstudios, encuestas y mapas interactivos con sus datos y su código.\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "proyectos.html#paquetes",
+    "href": "proyectos.html#paquetes",
+    "title": "Proyectos",
+    "section": "Paquetes",
+    "text": "Paquetes\nHerramientas en R para trabajar con información pública y censal.\n\n\n    \n      \n      \n    \n\n\n\n\nTitle\nDescription\nCategories\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "proyectos.html#comunidad",
+    "href": "proyectos.html#comunidad",
+    "title": "Proyectos",
+    "section": "Comunidad",
+    "text": "Comunidad\n\nAviso para la comunidad\nLos paquetes y análisis de este sitio son abiertos. Si encuentras un error, tienes una idea o quieres sumar un caso de uso, puedes participar.\n\nEscribirme: soc.gtorrescal@gmail.com"
+  },
+  {
+    "objectID": "publicaciones.html",
+    "href": "publicaciones.html",
+    "title": "Publicaciones",
+    "section": "",
+    "text": "Serie de la Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana, Universidad Católica San Pablo.\n\n2025 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2025.\n2024 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2024.\n2023 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2021-2023.\n2022 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2016-2022.\n\n\n\n\n\n2026 · censosperu: paquete de R para trabajar con los Censos Nacionales 2025 del INEI."
+  },
+  {
+    "objectID": "publicaciones.html#publicaciones",
+    "href": "publicaciones.html#publicaciones",
+    "title": "Publicaciones",
+    "section": "",
+    "text": "Serie de la Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana, Universidad Católica San Pablo.\n\n2025 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2025.\n2024 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2024.\n2023 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2021-2023.\n2022 · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2016-2022.\n\n\n\n\n\n2026 · censosperu: paquete de R para trabajar con los Censos Nacionales 2025 del INEI."
+  },
+  {
+    "objectID": "publicaciones.html#participaciones",
+    "href": "publicaciones.html#participaciones",
+    "title": "Publicaciones",
+    "section": "Participaciones",
+    "text": "Participaciones\n\nPonencias y congresos\n\n2019 · Éxodo venezolano: Los buenos somos más. I Congreso Nacional Estudiantil de Ciencias Sociales.\n\n\n\nProyectos y laboratorios\n\n2022 · Laboratorio de Proyectos Culturales Venezuela Presente. Organizado por UNESCO, OIM y la Municipalidad Provincial de Arequipa.\n2022 · Proyecto cultural Retazos Culturales (ganador de apoyo logístico).\n2022 · Formulación de iniciativas de emprendimiento con el Comité de Damas “Nueva Esperanza”. Santuario Nacional Los Manglares de Tumbes (SERNANP)."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Gustavo Torres Calderón",
+    "section": "",
+    "text": "Soy investigador en Arequipa, Perú, con formación en Sociología y estudios de maestría en Educación Superior. Trabajo con datos cuantitativos y encuestas sobre gobierno, participación política y seguridad ciudadana, y enseño Econometría y Taller de Investigación en la Universidad Católica San Pablo.\nDesarrollo herramientas en R para el análisis de datos: mapas electorales interactivos y paquetes para trabajar con información censal. Estoy afiliado al Instituto de Gobierno y Desarrollo Humano (IGDH)."
+  },
+  {
+    "objectID": "index.html#líneas-de-trabajo",
+    "href": "index.html#líneas-de-trabajo",
+    "title": "Gustavo Torres Calderón",
+    "section": "Líneas de trabajo",
+    "text": "Líneas de trabajo\n\nAnálisis electoral y mapas interactivos\nEncuestas y estudios de opinión pública\nSeguridad ciudadana y problemas públicos\nEconometría y métodos cuantitativos\nSoftware en R para datos censales"
+  },
+  {
+    "objectID": "index.html#explora-el-sitio",
+    "href": "index.html#explora-el-sitio",
+    "title": "Gustavo Torres Calderón",
+    "section": "Explora el sitio",
+    "text": "Explora el sitio\n\nProyectos: análisis, mapas y paquetes de R.\nSobre mí: trayectoria académica."
+  }
+]
