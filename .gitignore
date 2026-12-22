@@ -1,0 +1,10 @@
+.RData
+.Rhistory
+.Rproj.user/
+rsconnect/
+.quarto/
+_site/
+.Rproj.user
+.httr-oauth
+.DS_Store
+.quarto

@@ -1,0 +1,38 @@
+---
+title: "Publicaciones"
+subtitle: "Publicaciones y ponencias"
+title-block-banner: "#0b1f3a"
+title-block-banner-color: "#ffffff"
+page-layout: full
+toc: true
+toc-title: "En esta página"
+toc-location: right
+lang: es
+---
+
+## Publicaciones
+
+### Encuestas e informes técnicos
+
+Serie de la **Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana**, Universidad Católica San Pablo.
+
+- **2025** · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2025.
+- **2024** · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2024.
+- **2023** · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2021-2023.
+- **2022** · Encuesta de Victimización y Percepción de Seguridad Ciudadana en Arequipa Metropolitana 2016-2022.
+
+### Software
+
+- **2026** · **censosperu**: paquete de R para trabajar con los Censos Nacionales 2025 del INEI.
+
+## Participaciones
+
+### Ponencias y congresos
+
+- **2019** · *Éxodo venezolano: Los buenos somos más*. I Congreso Nacional Estudiantil de Ciencias Sociales.
+
+### Proyectos y laboratorios
+
+- **2022** · Laboratorio de Proyectos Culturales *Venezuela Presente*. Organizado por UNESCO, OIM y la Municipalidad Provincial de Arequipa.
+- **2022** · Proyecto cultural *Retazos Culturales* (ganador de apoyo logístico).
+- **2022** · Formulación de iniciativas de emprendimiento con el Comité de Damas "Nueva Esperanza". Santuario Nacional Los Manglares de Tumbes (SERNANP).

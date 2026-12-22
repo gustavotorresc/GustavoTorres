@@ -1,0 +1,36 @@
+---
+title: "Gustavo Torres Calderón"
+subtitle: "Sociólogo · Investigación cuantitativa y análisis de datos"
+image: Perfil.jpg
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/gustavotorresc
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/gustavotorres-calderon
+    - icon: envelope
+      text: Contacto
+      href: mailto:tu@correo.com
+---
+
+Soy investigador en Arequipa, Perú, con formación en Sociología y estudios de maestría en Educación Superior. Trabajo con datos cuantitativos y encuestas sobre gobierno, participación política y seguridad ciudadana, y enseño Econometría y Taller de Investigación en la Universidad Católica San Pablo.
+
+Desarrollo herramientas en R para el análisis de datos: mapas electorales interactivos y paquetes para trabajar con información censal. Estoy afiliado al Instituto de Gobierno y Desarrollo Humano (IGDH).
+
+## Líneas de trabajo
+
+- Análisis electoral y mapas interactivos
+- Encuestas y estudios de opinión pública
+- Seguridad ciudadana y problemas públicos
+- Econometría y métodos cuantitativos
+- Software en R para datos censales
+
+## Explora el sitio
+
+- [**Proyectos**](proyectos.qmd): análisis, mapas y paquetes de R.
+- [**Sobre mí**](about.qmd): trayectoria académica.

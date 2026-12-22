@@ -1,0 +1,51 @@
+---
+title: "Proyectos"
+subtitle: "Herramientas, mapas y paquetes en R para el análisis de datos sociales y electorales"
+title-block-banner: "#0b1f3a"
+title-block-banner-color: "#ffffff"
+page-layout: full
+listing:
+  - id: analisis
+    contents: proyectos/analisis
+    type: grid
+    sort: "date desc"
+    fields: [image, title, description, categories]
+    categories: true
+    grid-columns: 3
+    image-height: 220px
+    max-description-length: 140
+  - id: paquetes
+    contents: proyectos/paquetes
+    type: table
+    sort: "date desc"
+    fields: [title, description, categories]
+    categories: true
+---
+
+::: intro
+Una selección de trabajos donde combino **datos**, **código** y **visualización** para entender procesos políticos y sociales en el Perú.
+:::
+
+## Análisis {.seccion}
+
+Estudios, encuestas y mapas interactivos con sus datos y su código.
+
+::: {#analisis}
+:::
+
+## Paquetes {.seccion}
+
+Herramientas en R para trabajar con información pública y censal.
+
+::: {#paquetes}
+:::
+
+## Comunidad {.seccion}
+
+::: aviso-comunidad
+### Aviso para la comunidad
+
+Los paquetes y análisis de este sitio son abiertos. Si encuentras un error, tienes una idea o quieres sumar un caso de uso, puedes participar.
+
+- **Escribirme:** [soc.gtorrescal\@gmail.com](mailto:soc.gtorrescal@gmail.com)
+:::
